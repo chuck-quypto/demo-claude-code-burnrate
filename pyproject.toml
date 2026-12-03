@@ -1,0 +1,21 @@
+[project]
+name = "burnrate"
+version = "0.1.0"
+description = "Price your Claude Code logs at API rates and track dollars per 1% of the weekly limit"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+burnrate = "burnrate.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.ruff]
+line-length = 100
